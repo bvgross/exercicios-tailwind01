@@ -1,10 +1,11 @@
 import { useState } from 'react';
 import { CardPerfil } from './components/CardPerfil';
 import { ListaProdutos } from './components/ListaProdutos';
+import { Dashboard } from './components/Dashboard';
 
 function App() {
 
-  const exercicios = [<CardPerfil />, <ListaProdutos />];
+  const exercicios = [<CardPerfil />, <ListaProdutos />, <Dashboard />];
   const [exercicioIndex, setExercicioIndex] = useState<number>(1);
 
   const handleClick = () => {

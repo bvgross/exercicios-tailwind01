@@ -1,8 +1,8 @@
 import { useState } from "react";
-import camiseta from "../../../public/img/produtos/img1.png";
-import tenis from "../../../public/img/produtos/img2.png";
-import mochila from "../../../public/img/produtos/img3.png";
-import jaqueta from "../../../public/img/produtos/img4.png";
+import camiseta from "/img/produtos/img1.png";
+import tenis from "/img/produtos/img2.png";
+import mochila from "/img/produtos/img3.png";
+import jaqueta from "/img/produtos/img4.png";
 
 const products = [
   { id: 1, name: "Camiseta", price: 59.9, category: "Roupas", img: camiseta },
